@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Fitness Buddy</title>
+</head>
+<body>
+  <h1>Fitness Buddy – AI Health & Fitness Coach</h1>
+  <p>Built with IBM watsonx Orchestrate. Use the chat button to ask for workouts, meal ideas or motivation.</p>
+
+  <script>
+  window.wxOConfiguration = {
+    orchestrationID: "2211a99db382408faf2214eb9384f011_d9eb74ec-e62f-4e2b-bbba-a71bf73f119a",
+    hostURL: "https://au-syd.watson-orchestrate.cloud.ibm.com",
+    rootElementID: "root",
+    deploymentPlatform: "ibmcloud",
+    crn: "crn:v1:bluemix:public:watsonx-orchestrate:au-syd:a/2211a99db382408faf2214eb9384f011:d9eb74ec-e62f-4e2b-bbba-a71bf73f119a::",
+    chatOptions: {
+        agentId: "6ab29b6c-9a3a-4614-b431-89d3f6f91bb9", 
+    }
+  };
+  setTimeout(function () {
+    const script = document.createElement('script');
+    script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+    script.addEventListener('load', function () {
+        wxoLoader.init();
+    });
+    document.head.appendChild(script);
+  }, 0);                     
+</script>
+
+</body>
+</html>
