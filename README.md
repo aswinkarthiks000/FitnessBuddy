@@ -39,7 +39,7 @@ watsonx Orchestrate chat interface
 Fitness Buddy agent
    |-- Behavior prompt (scope, workflow, safety rules)
    |-- Knowledge base (workout and diet PDF documents)
-   |-- Language model: [GPT-OSS 120B]
+   |-- Language model: GPT-OSS 120B
    |
    v
 Personalised plan: workout + meal ideas + habit tip + motivation
@@ -104,7 +104,7 @@ The agent is deployed as a live version in IBM watsonx Orchestrate (version 1.0.
 
 ## Future Scope
 
-- A web interface for easy public access (for example with Streamlit)
+- A custom web interface with login and saved progress
 - Progress tracking and weekly personalised plans
 - Multi-language support
 - Voice input and wearable integration
