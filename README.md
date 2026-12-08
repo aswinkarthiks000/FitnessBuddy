@@ -7,7 +7,7 @@ Fitness Buddy is a conversational agent that gives personalised home workouts, s
 **Author:** Aswin Karthik S
 **Program:** IBM SkillsBuild for University Engagements (AICTE) with Edunet Foundation
 **Domain:** Health, Fitness & Wellness (Agentic AI)
-
+**Live demo:** https://aswinkarthiks000.github.io/FitnessBuddy/
 ---
 
 ## Problem Statement
